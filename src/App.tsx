@@ -51,7 +51,7 @@ function App() {
   }, []);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/community-alert-web">
       <Routes>
         {/* Public Routes */}
         <Route path="/" element={<WelcomeView />} />
